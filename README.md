@@ -1,4 +1,4 @@
-# AI-BOP-DEMO
+# AI-Business-Operation-Platform-DEMO
 
 This project contains a minimal Node.js demo to integrate with the Monday.com GraphQL API.
 
@@ -29,5 +29,7 @@ npm install
 ```bash
 npm start
 ```
+
+This demo will fetch the first Monday board, read its tasks, and print a lightweight status summary.
 
 Note: The demo reads `MONDAY_API_TOKEN` from environment variables. Do not share your token publicly.
